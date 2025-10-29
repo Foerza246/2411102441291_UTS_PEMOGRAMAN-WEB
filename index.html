@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulir Data Mahasiswa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 20px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    form {
+      width: 300px;
+      background-color: #f0f0f0;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    form label {
+      font-weight: bold;
+      color: #555;
+    }
+
+    form input,
+    form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      background-color: #eaeaea;
+    }
+
+    form button {
+      width: 100%;
+      padding: 12px;
+      background-color: #888;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #666;
+    }
+
+    form h6 {
+      margin-top: 20px;
+    }
+
+    form h6 p {
+      background-color: #e0e0e0;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .right-section {
+      flex: 1;
+      margin-top: 20px;
+    }
+
+    .card-box {
+      background-color: #fff;
+      padding: 16px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+      margin-top: -60px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    table th {
+      background-color: #e0e0e0;
+      color: #333;
+      padding: 10px;
+      text-align: left;
+      border: 1px solid #aaa;
+    }
+
+    table td {
+      padding: 8px;
+      border: 1px solid #aaa;
+      background-color: #f7f7f7;
+    }
+
+    .info-cell {
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+  <h1>Input Data</h1>
+
+  <div class="container">
+    <form id="myForm">
+      <label for="name">Nama Lengkap</label><br />
+      <input type="text" id="name" placeholder="Masukkan nama" /><br />
+
+      <label for="nim">NIM</label><br />
+      <input type="text" id="nim" placeholder="Masukkan NIM" /><br />
+
+      <label for="semester">Semester</label><br />
+      <input type="number" id="semester" placeholder="Masukkan semester" /><br />
+
+      <label for="programStudi">Program Studi</label><br />
+      <select id="programStudi">
+        <option value="">-- Pilih Program Studi --</option>
+        <option value="Teknik Informatika">Teknik Informatika</option>
+        <option value="Sistem Informasi">Sistem Informasi</option>
+        <option value="Manajemen Informatika">Manajemen Informatika</option>
+        <option value="Teknik Komputer">Teknik Komputer</option>
+      </select><br />
+
+      <label for="email">Email</label><br />
+      <input type="email" id="email" placeholder="Masukkan email" /><br />
+
+      <button type="submit">Kirim Data</button>
+      <h6><p><strong>Isi data mahasiswa dengan benar.</strong></p></h6>
+    </form>
+
+    <div class="right-section">
+      <div class="card-box">
+        <h2>Informasi Pengiriman</h2>
+        <table>
+          <thead>
+            <tr><th>Apa yang terjadi saat Anda klik "kirim data"?</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>✔️ Data diimplementasikan ke console</td></tr>
+            <tr><td>✔️ Data disimpan di array</td></tr>
+            <tr><td>✔️ Jalankan data di update</td></tr>
+            <tr><td>✔️ Form akan kosong kembali</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-box">
+        <h2>Table Mahasiswa</h2>
+        <table id="mahasiswaTable">
+          <thead>
+            <tr>
+              <th>NO</th>
+              <th>NAMA</th>
+              <th>INFO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>zulfiansyah</td>
+              <td class="info-cell">prodi: Teknik Informatika<br />Semester: 3</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Taufik pratama iskandar</td>
+              <td class="info-cell">Prodi: Sistem Informasi<br />Semester: 3</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
